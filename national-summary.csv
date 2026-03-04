@@ -1,0 +1,22 @@
+metric,value,description
+total_firms_called,1000,Personal injury law firms selected via Google Search across major and mid-size markets
+study_period,"February 16–22, 2026",All calls placed after 5pm local time on weekday evenings and weekends
+states_covered,17,From New York to Los Angeles and Miami to Chicago
+cities_covered,25,Major and mid-size US markets
+unanswered_rate_pct,41,Firms that never answered after-hours calls
+voicemail_hangup_rate_pct,80,Callers who hit voicemail hang up and never call back
+first_firm_hire_rate_pct,78,Clients hire the first firm that answers the phone
+ai_response_rate_pct,3,Firms that had any AI or automated intake system
+claim_24hr_availability_pct,74,Firms advertising round-the-clock availability
+broke_24hr_promise_pct,29,Of firms claiming 24hr availability that didn't answer
+worst_day,Friday,Only 45% answer rate — when nonfatal crashes peak nationally
+total_unanswered_calls,409,Calls that went unanswered across the study
+estimated_lost_fees_usd,1346400,Estimated lost fees from 409 unanswered calls
+cost_per_missed_call_marketing_low_usd,700,Low end of wasted marketing spend per missed call
+cost_per_missed_call_marketing_high_usd,1500,High end of wasted marketing spend per missed call
+potential_fee_per_case_low_usd,10000,Low end of potential fee revenue at risk per missed call
+potential_fee_per_case_high_usd,18000,High end of potential fee revenue at risk per missed call
+contact_odds_drop,100x,Contact odds drop 100x between 5 and 30 minutes
+pct_who_contact_attorney_hire_one,87,Of people who contact an attorney hire one
+pct_contact_single_firm,72,Only contact a single firm
+first_responder_win_rate_pct,78,First firm to respond wins the client

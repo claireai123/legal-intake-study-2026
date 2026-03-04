@@ -1,0 +1,26 @@
+city,state,region,calls_placed,answer_rate_pct,unanswered_rate_pct
+Las Vegas,NV,West,92,71.7,28.3
+New York,NY,Northeast,75,78.7,21.3
+Chicago,IL,Midwest,71,53.5,46.5
+Denver,CO,West,65,52.3,47.7
+Boston,MA,Northeast,62,51.6,48.4
+Orlando,FL,Southeast,53,52.8,47.2
+Detroit,MI,Midwest,52,36.5,63.5
+Los Angeles,CA,West,48,56.2,43.8
+Memphis,TN,Southeast,46,39.1,60.9
+Miami,FL,Southeast,45,57.8,42.2
+Seattle,WA,West,45,55.6,44.4
+St. Louis,MO,Midwest,41,41.5,58.5
+Philadelphia,PA,Northeast,35,62.9,37.1
+Phoenix,AZ,West,35,57.1,42.9
+Baltimore,MD,Northeast,33,66.7,33.3
+Atlanta,GA,Southeast,32,56.2,43.8
+Dallas,TX,West,29,51.7,48.3
+Pittsburgh,PA,Northeast,29,62.1,37.9
+New Orleans,LA,Southeast,28,53.6,46.4
+Palo Alto,CA,West,23,43.5,56.5
+San Francisco,CA,West,21,57.1,42.9
+Nashville,TN,Southeast,11,45.5,54.5
+Houston,TX,West,10,70.0,30.0
+San Diego,CA,West,10,70.0,30.0
+San Antonio,TX,West,9,100.0,0.0
